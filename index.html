@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Folio Man | Bhumika Dhanuka</title>
+  <meta name="description" content="Textile design portfolio of Bhumika Dhanuka, as a cross-stitch arcade game.">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <a class="skip-link" id="skip-link" href="#/list"></a>
+  <div id="live" class="sr-only" aria-live="polite"></div>
+
+  <!-- Screen: Home / Start -->
+  <main id="screen-home" class="screen" aria-label="Home">
+    <div class="home-inner">
+      <h1 id="home-title" class="title-wrap"></h1>
+      <p id="home-hint" class="hint"></p>
+      <ul id="contact" class="menu" aria-label="Contact"></ul>
+      <button id="press-start" class="menu-btn" type="button"></button>
+    </div>
+  </main>
+
+  <!-- Screen: How to play (legend) -->
+  <section id="screen-howto" class="screen" aria-label="How to play" hidden>
+    <div class="howto">
+      <h2 id="howto-title" class="legend-title howto-title"></h2>
+      <p id="help" class="help"></p>
+      <h3 id="legend-title" class="legend-title"></h3>
+      <div class="howto-row">
+        <ul id="legend" class="legend"></ul>
+        <div id="cherry" class="cherry" aria-hidden="true"></div>
+      </div>
+      <button id="start-game" class="menu-btn" type="button"></button>
+    </div>
+  </section>
+
+  <!-- Screen: Game -->
+  <section id="screen-game" class="screen" aria-label="Maze game" hidden>
+    <div class="game-layout">
+      <div class="game-side">
+        <a id="game-skip" class="plain-link" href="#/list"></a>
+      </div>
+      <div id="maze-wrap" class="maze-wrap">
+        <div id="maze-stage" class="maze-stage">
+          <canvas id="maze" role="img" aria-label="Cross-stitch maze. Choose a red target to send Folio Man to that project."></canvas>
+          <div id="targets-layer" class="targets-layer"></div>
+          <div id="hint" class="click-hint" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen: Project deck -->
+  <section id="screen-deck" class="screen" aria-label="Project slides" hidden>
+    <header class="deck-bar">
+      <button id="deck-back" class="stitch-btn" type="button"></button>
+      <h2 id="deck-title" class="deck-title"></h2>
+      <span id="counter" class="counter"></span>
+      <button id="menu-toggle" class="stitch-btn" type="button" aria-controls="thumbs" aria-expanded="false"></button>
+    </header>
+    <div class="deck-progress" aria-hidden="true"><i id="bar"></i></div>
+    <div id="thumbs" class="thumbs" hidden></div>
+    <div id="slide-stage" class="stage" tabindex="-1"></div>
+    <footer class="deck-nav">
+      <button id="prev" class="stitch-btn" type="button"></button>
+      <div id="dots" class="dots"></div>
+      <button id="next" class="stitch-btn" type="button"></button>
+    </footer>
+  </section>
+
+  <!-- Screen: plain list of every project (accessible alternative to the game) -->
+  <nav id="screen-list" class="screen list-screen" aria-label="All projects" hidden>
+    <h2 id="list-title"></h2>
+    <div id="list-body"></div>
+    <p><a id="list-home" class="plain-link" href="#/"></a></p>
+  </nav>
+
+  <script src="src/font.js"></script>
+  <script src="src/config.js"></script>
+  <script src="src/projects.js"></script>
+  <script src="src/stitch.js"></script>
+  <script src="src/game.js"></script>
+  <script src="src/slides.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>

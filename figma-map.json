@@ -1,0 +1,50 @@
+{
+  "_about": "Maps Figma layer names to the code location they control. Used when re-syncing: read the Figma node with get_design_context, then update the listed config path.",
+  "figmaFile": "https://www.figma.com/design/Zue9cpMTgVuzUDeMgj5Veg",
+  "variables": {
+    "color/background": "FOLIO.tokens.color.background",
+    "color/mazeOutline": "FOLIO.tokens.color.mazeOutline",
+    "color/target": "FOLIO.tokens.color.target",
+    "color/pathDots": "FOLIO.tokens.color.pathDots",
+    "color/character": "FOLIO.tokens.color.character",
+    "spacing/xs..xxl": "FOLIO.tokens.spacing.*",
+    "type/titleCell": "FOLIO.tokens.type.titleCell",
+    "type/menuCell": "FOLIO.tokens.type.menuCell",
+    "type/slideTitleCell": "FOLIO.tokens.type.slideTitleCell",
+    "type/labelScale": "FOLIO.tokens.type.labelScale",
+    "type/bodySize": "FOLIO.tokens.type.bodySize",
+    "type/captionSize": "FOLIO.tokens.type.captionSize"
+  },
+  "text": {
+    "Home/* > Contact/Name": "FOLIO.text.studentName",
+    "Home/* > Contact/Email": "FOLIO.text.email",
+    "Home/* > Contact/Phone": "FOLIO.text.phone",
+    "Home/* > Menu/PressStart": "FOLIO.text.pressStart",
+    "Home/* > Title/Subtitle": "FOLIO.text.homeHint",
+    "Game/Desktop > Sidebar > Help": "FOLIO.text.helpText",
+    "Game/Desktop > Skip-Link": "FOLIO.text.skipLink",
+    "Slide/*-Button 'BACK TO MAZE'": "FOLIO.text.backToMaze",
+    "Game/Desktop > Hint/Click-A-Target": "FOLIO.text.clickHint"
+  },
+  "targets": {
+    "_note": "Target/<Zone>-<Name> instance position -> col,row. col = (x - mazeOriginX) / (5 * cell); row = (y - mazeOriginY) / (5 * cell). Desktop: origin (480,50), cell 6.4 (one tile = 32px). Mobile: origin (11,150), cell 3.5 (one tile = 17.5px). The target must land on a '.' tile of FOLIO.maze.rows.",
+    "Target/Resume": "FOLIO.targets[id=resume]",
+    "Target/Embroidery-Catan": "FOLIO.targets[id=embroidery-catan]",
+    "Target/Embroidery-Nazaqat": "FOLIO.targets[id=embroidery-chikankari]",
+    "Target/Print-Elephant": "FOLIO.targets[id=print-elephant]",
+    "Target/Weaving-Beaches": "FOLIO.targets[id=weaving-beaches]",
+    "Label/<same names>": "FOLIO.targets[].label",
+    "Target variants": "Zone=<zone>, Visited=False|True (Visited=True shows the checkmark; code state only)"
+  },
+  "slides": {
+    "_note": "Section 'Category / Project' = one FOLIO_PROJECTS entry. Frame 'Category / Project / Slide NN' = slides[NN-1] (ignore '(Mobile)' twins). Layout variant -> layout; text properties Title/Body/Caption -> title/body/caption; replaced image fills -> projects/<id>/NN.jpg.",
+    "Layout=Hero": "hero",
+    "Layout=Title": "title",
+    "Layout=Text": "text",
+    "Layout=Full": "full",
+    "Layout=Grid": "grid"
+  },
+  "game": {
+    "note": "Travel speed, arrival pause, hit radius and reduced-motion step live in FOLIO.game (no Figma layer)."
+  }
+}
